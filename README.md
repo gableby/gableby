@@ -40,5 +40,12 @@ Furniture, bath and bedding, home décor, kitchen and dining, lighting, organiza
 - [Home Essentials Guides](https://github.com/gableby/home-essentials-guides) — buying and styling checklists by category
 - [Shopify SEO & GEO Toolkit](https://github.com/gableby/shopify-seo-geo-toolkit) — SEO checks, JSON-LD templates, and internal linking notes
 
+## Profiles
+
+- YouTube: https://www.youtube.com/@gableby
+- Pinterest: https://www.pinterest.com/gableby/
+- Tumblr: https://www.tumblr.com/gableby
+- Medium: https://medium.com/@gableby
+
 ---
 *Last updated: 2026-12-15.*
