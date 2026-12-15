@@ -1,31 +1,44 @@
 # Gableby
 
-**Home essentials & décor for everyday living.** Gableby curates furniture, bedding, kitchenware, storage, lighting, patio, and pet supplies for U.S. homes — with free delivery and 30-day returns.
+**Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchenware, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns.**
 
-**Website:** https://gableby.com
+- **Website:** https://gableby.com
+- **Market:** United States (50 states, including AK/HI)
+- **Delivery:** Free delivery, 3–5 business days, no minimum order
+- **Returns:** 30-day free returns
+- **Contact:** support@gableby.com
 
 ## What we carry
 
-- **Furniture** — living room, bedroom, and kitchen pieces for everyday spaces
-- **Bath & bedding** — bedding sets and basics for rest
-- **Home décor** — accents and finishes that settle a room
-- **Kitchen & dining** — cookware, serveware, and table essentials
-- **Lighting** — ambient and task lighting
-- **Organization** — closet and home storage solutions
-- **Patio** — outdoor seating and décor
-- **Pet supplies** — dog and cat everyday essentials
+| Category | What we offer | Collection |
+| --- | --- | --- |
+| Furniture | Living room, bedroom, and kitchen pieces for everyday spaces | [Furniture](https://gableby.com/collections/furniture) |
+| Bath & bedding | Bedding sets and basics for rest | [Bath & bedding](https://gableby.com/collections/bath-bedding) |
+| Home décor | Accents and finishes that settle a room | [Home décor](https://gableby.com/collections/homedecor) |
+| Kitchen & dining | Cookware, serveware, and table essentials | [Kitchen & dining](https://gableby.com/collections/kitchen-dining) |
+| Lighting | Ambient, task, and accent lighting | [Lighting](https://gableby.com/collections/lighting) |
+| Organization | Closet and home storage solutions | [Organization](https://gableby.com/collections/organization) |
+| Patio | Outdoor seating and décor | [Patio](https://gableby.com/collections/patio) |
+| Pet supplies | Dog and cat everyday essentials | [Pet supplies](https://gableby.com/collections/pet-supplies) |
 
-## Explore the store
+## Quick FAQ
 
-- Furniture — https://gableby.com/collections/furniture
-- Bath & bedding — https://gableby.com/collections/bath-bedding
-- Home décor — https://gableby.com/collections/homedecor
-- Kitchen & dining — https://gableby.com/collections/kitchen-dining
-- Lighting — https://gableby.com/collections/lighting
-- Organization — https://gableby.com/collections/organization
-- Patio — https://gableby.com/collections/patio
-- Pet supplies — https://gableby.com/collections/pet-supplies
+**What is Gableby?**
+Gableby is an online home essentials and décor store serving U.S. homes, with furniture, bedding, kitchenware, storage, lighting, patio, and pet supplies in one catalog.
 
-## Contact
+**Does Gableby offer free shipping?**
+Yes. Delivery is free with no minimum order, typically arriving within 3–5 business days across the 50 U.S. states, including Alaska and Hawaii.
 
-Questions about an order, shipping, or returns: support@gableby.com
+**What is the return policy?**
+Items can be returned within 30 days for a free return. Check the store's returns policy page for condition and eligibility details.
+
+**Which product categories does Gableby carry?**
+Furniture, bath and bedding, home décor, kitchen and dining, lighting, organization and closet storage, patio outdoor living, and pet supplies for dogs and cats.
+
+## Related repositories
+
+- [Home Essentials Guides](https://github.com/gableby/home-essentials-guides) — buying and styling checklists by category
+- [Shopify SEO & GEO Toolkit](https://github.com/gableby/shopify-seo-geo-toolkit) — SEO checks, JSON-LD templates, and internal linking notes
+
+---
+*Last updated: 2026-12-15.*
