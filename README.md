@@ -1,6 +1,6 @@
 # Gableby
 
-**Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns.**
+**Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns across the United States.**
 
 - **Website:** https://gableby.com
 - **Market:** United States (50 states, including AK/HI)
