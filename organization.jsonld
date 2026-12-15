@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://gableby.com/#organization",
+  "name": "Gableby",
+  "url": "https://gableby.com/",
+  "description": "Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns across the United States.",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "support@gableby.com",
+    "areaServed": "US",
+    "availableLanguage": "English"
+  },
+  "sameAs": [
+    "https://github.com/gableby",
+    "https://www.youtube.com/@gableby",
+    "https://www.pinterest.com/gableby/",
+    "https://www.tumblr.com/gableby",
+    "https://medium.com/@gableby"
+  ]
+}
