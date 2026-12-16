@@ -1,0 +1,16 @@
+# Gableby
+
+> Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns across the United States.
+
+## Store
+- [Gableby main store](https://gableby.com/): Furniture, bedding, kitchen, storage, lighting, patio, and pet supplies; free standard delivery and 30-day free returns across the United States.
+
+## Resources
+- [Home Essentials Guides](https://github.com/gableby/home-essentials-guides): Buying and styling checklists by category, with room-by-room essentials and FAQ.
+- [Shopify SEO & GEO Toolkit](https://github.com/gableby/shopify-seo-geo-toolkit): SEO checks, JSON-LD templates, and internal linking notes for Shopify home-goods stores.
+
+## Brand facts
+- Market: United States (50 states, incl. Alaska and Hawaii)
+- Standard delivery: Free, 3–5 business days, no minimum purchase
+- Returns: 30-day free returns, no minimum purchase
+- Public contact: support@gableby.com
