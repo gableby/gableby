@@ -47,6 +47,7 @@ Furniture, bath and bedding, home décor, kitchen and dining, lighting, organiza
 - Tumblr: https://www.tumblr.com/gableby
 - Bluesky: https://bsky.app/profile/gableby.bsky.social
 - Mastodon: https://mastodon.social/@gableby
+- Hugging Face: https://huggingface.co/gableby
 
 ---
 *Last updated: 2026-12-15.*
