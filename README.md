@@ -49,6 +49,7 @@ Furniture, bath and bedding, home décor, kitchen and dining, lighting, organiza
 - Mastodon: https://mastodon.social/@gableby
 - Hugging Face: https://huggingface.co/gableby
 - Zenodo: https://zenodo.org/records/25379475
+- Figshare: https://figshare.com/articles/dataset/Gableby_Open_Data_Home_Essentials_and_D_cor_Category_Facts_Room_Coverage_and_Sizing_Reference_Standards_U_S_Market_v1_0_0/35397595
 
 ---
 *Last updated: 2026-12-18.*
