@@ -48,6 +48,7 @@ Furniture, bath and bedding, home décor, kitchen and dining, lighting, organiza
 - Bluesky: https://bsky.app/profile/gableby.bsky.social
 - Mastodon: https://mastodon.social/@gableby
 - Hugging Face: https://huggingface.co/gableby
+- Zenodo: https://zenodo.org/records/25379475
 
 ---
-*Last updated: 2026-12-15.*
+*Last updated: 2026-12-18.*
